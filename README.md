@@ -1,36 +1,15 @@
-# 🐍 Python Engineering Lab
+# Python Engineering Lab
 
-A structured collection of core Python utilities and standalone CLI tools built from scratch using only Python's standard library—no external dependencies required.
+My collection of Python scripts, COA utilities, and small CLI tools that I'm building...
 
----
+## What's Inside
 
-## 📂 Repository Structure
+* **GitHub Profile Fetcher** (`projects/github_profile_fetcher.py`) — Pulls live user stats and recent repos from the GitHub API right into the terminal.
+* **Smart File Organizer** (`projects/smart_file_organizer.py`) — Automatically sorts messy folders (like Downloads) by file type, with a `--dry-run` option to preview first.
+* **Password Entropy Auditor** (`projects/password_entropy_auditor.py`) — Checks password strength in bits using Shannon entropy and generates secure random passwords.
+* **COA Number Systems Converter** (`01-core-engineering/number_systems_coa.py`) — Converts decimal numbers to Binary, Octal, Hex, and 8-bit 2's complement.
 
-```text
-python-engineering-lab/
-├── README.md
-├── 01-core-engineering/
-│   └── number_systems_coa.py
-└── projects/
-    ├── github_profile_fetcher.py
-    ├── smart_file_organizer.py
-    └── password_entropy_auditor.py
-```
-
----
-
-## 🚀 Featured Modules & Mini-Projects
-
-| File | What It Does | Key Python Concepts |
-| :--- | :--- | :--- |
-| `projects/github_profile_fetcher.py` | Pulls live profile info, stats, and recently updated repos for any GitHub username | `urllib.request`, REST APIs, `json`, error handling |
-| `projects/smart_file_organizer.py` | Sorts files in a folder into categorized subfolders with a `--dry-run` preview flag | `pathlib`, `shutil`, `argparse`, filesystem automation |
-| `projects/password_entropy_auditor.py` | Calculates password entropy in bits, rates strength, and generates secure passwords | `secrets`, `math`, `string`, security basics |
-| `01-core-engineering/number_systems_coa.py` | Converts decimal integers to Binary, Octal, Hex, and 8-bit two's complement | Base conversion, bitwise formatting, modular functions |
-
----
-
-## ⚙️ How to Run
+## Run Locally
 
 ```bash
 git clone [https://github.com/Soham-Dhakate/python-engineering-lab.git](https://github.com/Soham-Dhakate/python-engineering-lab.git)
